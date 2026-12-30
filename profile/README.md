@@ -6,7 +6,9 @@ Codex Game Studio is a free, open-source template for directing game development
 
 **[Download the template](https://github.com/CodexGameStudio/codex-game-studio/releases/latest/download/Codex-Game-Studio.zip)** · [Build your first prompt](https://codexgamestudio.github.io/#start) · [Read the setup guide](https://github.com/CodexGameStudio/codex-game-studio/blob/main/START%20HERE.md)
 
-### Play a complete example
+### Try the games
+
+[**Open the arcade →**](https://codexgamestudio.github.io/arcade/) Watch gameplay or play [Afterburn](https://codexgamestudio.github.io/arcade/afterburn.html), a 3D racer, and [Last Ember](https://codexgamestudio.github.io/arcade/ember.html), a 2D sword duel. Both are intentionally small, single-round keyboard demos. For larger projects, the [studio workflow](https://github.com/CodexGameStudio/codex-game-studio/blob/main/docs/Studio.md) supports milestone planning, specialist roles and repeatable playtests.
 
 [**Play Driftlight in your browser →**](https://codexgamestudio.github.io/example/) Sail through the islands, collect three stars and reach the lighthouse. Use the arrow keys, WASD or touch. No installation required.
 
